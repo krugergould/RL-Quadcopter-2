@@ -1,35 +1,32 @@
-# Deep RL Quadcopter Controller
+# RL-Quadcopter-2
 
-*Teach a Quadcopter How to Fly!*
+Udacity Deep Reinforcement Learning Nanodegree starter project: teach a simulated quadcopter to fly.
 
-In this project, you will design an agent to fly a quadcopter, and then train it using a reinforcement learning algorithm of your choice! 
+**Honest status:** this is course starter code, and the work is **not finished**. The notebook's "Train your agent" and "Plot the rewards" cells are still `## TODO` placeholders, and the `agents/` package the notebook imports (`agents.policy_search`) is not in this repository, so the notebook will not run to the end. Treat it as an unfinished course project.
 
-## Project Instructions
+## What is here
 
-1. Clone the repository and navigate to the downloaded folder.
+| File | Purpose |
+| --- | --- |
+| `Quadcopter_Project.ipynb` | Project notebook (Udacity template, mostly unmodified) |
+| `physics_sim.py` | Quadcopter physics simulator (provided by the course) |
+| `task.py` | Sample hover-style task and reward definition |
+| `data.txt` | Sample simulation output |
+| `requirements.txt` | Pinned Python packages (old: `matplotlib==2.0.0`, `numpy==1.14.1`, `pandas==0.19.2`) |
 
-```
-git clone https://github.com/udacity/RL-Quadcopter-2.git
-cd RL-Quadcopter-2
-```
+## How to run (original course setup)
 
-2. Create and activate a new environment.
+The pinned versions are from 2018 and need an old Python (the course used 3.6).
 
 ```
 conda create -n quadcop python=3.6 matplotlib numpy pandas
 source activate quadcop
-```
-
-3. Create an [IPython kernel](http://ipython.readthedocs.io/en/stable/install/kernel_install.html) for the `quadcop` environment. 
-```
 python -m ipykernel install --user --name quadcop --display-name "quadcop"
-```
-
-4. Open the notebook.
-```
 jupyter notebook Quadcopter_Project.ipynb
 ```
 
-5. Before running code, change the kernel to match the `quadcop` environment by using the drop-down menu (**Kernel > Change kernel > quadcop**). Then, follow the instructions in the notebook.
+Not verified: I did not execute the notebook.
 
-6. You will likely need to install more pip packages to complete this project.  Please curate the list of packages needed to run your project in the `requirements.txt` file in the repository.
+## Credit
+
+Project template and simulator by Udacity (<https://github.com/udacity/RL-Quadcopter-2>). No license file is included here, so the template's original terms apply.
